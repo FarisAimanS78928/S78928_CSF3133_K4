@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>KampusFit Student Club</title>
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+    <nav class="side-nav" aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <main>
+        <header class="banner">
+            <img src="bannerB.jpg" alt="Illustration of a person lifting dumbbells in a gym">
+            <div class="banner-overlay">
+                <h1>KampusFit</h1>
+                <p>Move together. Grow stronger. Thrive on campus.</p>
+            </div>
+        </header>
+
+        <section id="about" class="section about-section">
+            <h2>About KampusFit</h2>
+            <p>KampusFit Club is a student fitness club that encourages
+                students to stay active, healthy and motivated.
+                We organise fitness activities, group workouts and
+                outdoor adventures for students of all fitness levels.
+            </p>
+            <p>Our mission is to build a healthy campus community
+                through exercise, teamwork and friendship.
+            </p>
+
+        </section>
+
+        <section id="coach" class="section coach-section">
+            <h2>Meet Your Coach</h2>
+            <article class="profile-card">
+                <img src="fitnessCoach.jpg" alt="Coach Ahmed Kasem" class="coach-image">
+                <h3>Ahmed Kasem</h3>
+                <p class="coach-title">Certified Fitness Coach</p>
+                <p>Kasem creates energetic, inclusive sessions for students of every fitness level.</p>
+                <nav class="social-links" aria-label="Social media links">
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+                    <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+                    <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+                </nav>
+                <a class="contact-button" href="mailto:kampusfit@university.edu">Contact</a>
+            </article>
+        </section>
+
+        <section id="join" class="join-section">
+            <h2>Join KampusFit</h2>
+            <div class="form-background">
+                <div class="form-panel">
+                    <div class="progress-label">
+                        <span id="progressLabel">Form completion</span>
+                        <span id="progressText">0%</span>
+                    </div>
+                    <div class="progress-container" role="progressbar"
+                         aria-labelledby="progressLabel" aria-valuemin="0"
+                         aria-valuemax="100" aria-valuenow="0">
+                        <div class="progress-bar" id="progressBar"></div>
+                    </div>
+                    <p id="readyMessage" class="ready-message" aria-live="polite"></p>
+                    <form id="signupForm">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" required>
+                        <label for="phone">Phone number</label>
+                        <input type="tel" id="phone" name="phone" required>
+                        <label for="activity">Preferred activity</label>
+                        <select id="activity" name="activity" required>
+                            <option value="">Choose an activity</option>
+                            <option value="yoga">Yoga</option>
+                            <option value="running">Running</option>
+                            <option value="football">Football</option>
+                            <option value="fitness">Gym Fitness</option>
+                        </select>
+                        <button type="submit">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>

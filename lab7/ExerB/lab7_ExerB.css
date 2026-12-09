@@ -1,0 +1,227 @@
+html { scroll-behavior: smooth; }
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #20332a;
+    background: #f4f8f5;
+}
+
+.side-nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 150px;
+    height: 100vh;
+    background: #173a2a;
+    padding-top: 24px;
+    z-index: 100;
+}
+
+.side-nav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 18px;
+    transition: background-color 0.2s, padding-left 0.2s;
+}
+
+.side-nav a:hover {
+    background: #3c8d63;
+    padding-left: 24px;
+}
+
+main { margin-left: 150px; }
+
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(520px, 80%);
+    padding: 24px;
+    text-align: center;
+    color: #ffffff;
+    background: rgba(23, 58, 42, 0.72);
+    border-radius: 8px;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px;
+    font-size: 42px;
+}
+
+.banner-overlay p { margin: 0; }
+
+.section {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 60px 30px;
+    scroll-margin-top: 20px;
+}
+
+.about-section p { line-height: 1.7; }
+.coach-section { text-align: center; }
+
+.profile-card {
+    max-width: 420px;
+    margin: 24px auto 0;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 18px rgba(32, 51, 42, 0.15);
+}
+
+.coach-image {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #3c8d63;
+}
+
+.profile-card h3 {
+    margin: 16px 0 4px;
+    font-size: 24px;
+}
+
+.coach-title {
+    color: #3c8d63;
+    font-weight: bold;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 18px 0;
+}
+
+.social-links a { color: #173a2a; }
+
+.contact-button {
+    display: inline-block;
+    padding: 10px 24px;
+    color: #ffffff;
+    text-decoration: none;
+    background: #3c8d63;
+    border-radius: 6px;
+}
+
+.join-section {
+    padding: 60px 30px 80px;
+    text-align: center;
+    scroll-margin-top: 20px;
+}
+
+.form-background {
+    max-width: 900px;
+    margin: 24px auto 0;
+    padding: 50px 20px;
+    background:
+        linear-gradient(rgba(20, 70, 45, 0.32), rgba(20, 70, 45, 0.32)),
+        url("photo3.jpg") center/cover no-repeat;
+    border-radius: 12px;
+}
+
+.form-panel {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: 24px;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.94);
+    border-radius: 8px;
+}
+
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+}
+
+.progress-container {
+    height: 18px;
+    margin-top: 8px;
+    overflow: hidden;
+    background: #dce6df;
+    border-radius: 20px;
+}
+
+.progress-bar {
+    width: 0;
+    height: 100%;
+    background: #3c8d63;
+    transition: width 0.3s;
+}
+
+.ready-message {
+    min-height: 22px;
+    margin: 8px 0;
+    color: #1f7a49;
+    font-weight: bold;
+    text-align: center;
+}
+
+form label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+form input,
+form select {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    border: 1px solid #9ab0a1;
+    border-radius: 4px;
+}
+
+form button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: 0;
+    border-radius: 4px;
+    color: #ffffff;
+    background: #173a2a;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+form button:hover { background: #3c8d63; }
+
+@media (max-width: 768px) {
+    .side-nav { width: 110px; }
+    main { margin-left: 110px; }
+    .banner-overlay {
+        width: calc(100% - 40px);
+        padding: 16px;
+    }
+    .banner-overlay h1 { font-size: 30px; }
+    .form-background { padding: 25px 12px; }
+    .form-panel {
+        max-width: 100%;
+        padding: 18px;
+    }
+    .profile-card { padding: 20px; }
+    .section,
+    .join-section {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+}

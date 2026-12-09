@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>EcoKampus Volunteer Day</title>
+        <link rel="stylesheet" href="lab7_ExerA.css">
+    </head>
+    <body>
+        <!-- Error 1 (Line 8): .banner used position: static, so the banner text could not be positioned relative to the banner; changed it to position: relative. -->
+        <!-- Error 2 (Line 42): slideIndex started at 0, but the code incremented it before displaying the first slide; initialized it to -1 so the first displayed index is 0. -->
+        <!-- Error 3 (Line 44): getElementsByClassName used the nonexistent "slides" class instead of "slide"; corrected it to "slide". -->
+        <!-- Error 4 (Line 49): the slideshow reset condition used > and reset to index 1 instead of checking >= and resetting to index 0. -->
+        <!-- Error 5 (Line 51): setTimeout called showSlides() immediately instead of passing the showSlides function reference. -->
+        <!-- Error 6 (Line 55): the progress button listener looked for "Join" even though the HTML id is "join"; corrected the id match. -->
+        <!-- Error 7 (Line 56): the progress condition allowed progress to exceed 100%; changed <= to <. -->
+        <!-- Error 8 (Line 59): the progress width was assigned as a number without the required % unit; appended "%". -->
+        <!-- Error 9 (Line 63): querySelector used "collapsible" instead of the ".collapsible" class selector. -->
+        <!-- Error 10 (Line 66): the FAQ if statement used "=" assignment instead of comparing the display value. -->
+        <nav class="side-nav" aria-label="Page sections">
+            <a href="#banner">Home</a>
+            <a href="#photos">Photos</a>
+            <a href="#registration">Registration</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+        <main>
+        <div class="banner" id="banner">
+            <img src="banner.jpg" alt="The word Volunteer above colorful raised hands">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </div>
+        <div class="slideshow" id="photos">
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </div>
+        <section id="registration">
+        <h2>Volunteer Registration Progress</h2>
+        <div class="progress-container">
+            <div class="progress-bar" id="bar"></div>
+            <span class="progress-text" id="progressText">0%</span>
+        </div>
+        <button id="join">Join as Volunteer</button>
+        <button id="reset">Reset</button>
+        <p id="fullMessage" class="full-message" aria-live="polite"></p>
+        </section>
+        <section id="faq">
+        <h2>Frequently Asked Questions</h2>
+        <button class="collapsible">Who can join?</button>
+        <div class="content"><p>All UMT students are welcome.</p></div>
+        <button class="collapsible">Is registration free?</button>
+        <div class="content"><p>Yes, registration and participation are free.</p></div>
+        <button class="collapsible">What should I bring?</button>
+        <div class="content"><p>Please bring comfortable clothing, a water bottle, and sunscreen.</p></div>
+        </section>
+        </main>
+        <script src="lab7_ExerA.js"></script>
+</body>
+</html>
