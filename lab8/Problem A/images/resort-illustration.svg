@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title description">
+  <title id="title">Pantai Permai Resort</title>
+  <desc id="description">A seaside resort beneath a bright sun.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop offset="0" stop-color="#bfe7ea"/>
+      <stop offset="1" stop-color="#e7f4ed"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e7490"/>
+      <stop offset="1" stop-color="#0b3c49"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#sky)"/>
+  <circle cx="760" cy="145" r="62" fill="#f2b544"/>
+  <path d="M0 355c135-35 232-20 354 8 134 31 258-8 369-26 91-15 162-4 237 15v188H0Z" fill="#87cbd0"/>
+  <path d="M0 415c133-28 225-15 344 10 126 26 251-9 368-28 94-15 170-2 248 18v125H0Z" fill="url(#sea)"/>
+  <path d="m120 411 360-215 360 215v129H120Z" fill="#0b3c49"/>
+  <path d="m80 414 400-240 400 240H80Z" fill="#0e7490"/>
+  <path d="m155 392 325-195 325 195Z" fill="#0b3c49"/>
+  <rect x="205" y="395" width="550" height="145" fill="#0b3c49"/>
+  <rect x="270" y="435" width="92" height="105" rx="4" fill="#f2b544"/>
+  <rect x="432" y="435" width="92" height="105" rx="4" fill="#f2b544"/>
+  <rect x="594" y="435" width="92" height="105" rx="4" fill="#f2b544"/>
+</svg>

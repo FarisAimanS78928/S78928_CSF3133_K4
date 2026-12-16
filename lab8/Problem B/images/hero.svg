@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 480" role="img" aria-labelledby="title description">
+  <title id="title">TechZone student gadgets</title>
+  <desc id="description">A laptop, headphones, and a smartphone on a deep purple background.</desc>
+  <defs>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d3baff"/>
+      <stop offset="1" stop-color="#b99aff"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="480" rx="36" fill="#211a45"/>
+  <circle cx="559" cy="122" r="77" fill="#ffc107"/>
+  <circle cx="147" cy="365" r="90" fill="#2c225e"/>
+  <g transform="translate(125 89)">
+    <rect x="88" y="34" width="344" height="236" rx="17" fill="#7026dd"/>
+    <rect x="103" y="49" width="314" height="204" rx="8" fill="#b99aff"/>
+    <rect x="126" y="72" width="120" height="10" rx="5" fill="#ffc107"/>
+    <rect x="126" y="96" width="266" height="8" rx="4" fill="#e1d8f6"/>
+    <rect x="126" y="116" width="229" height="8" rx="4" fill="#e1d8f6"/>
+    <rect x="126" y="155" width="108" height="61" rx="8" fill="#ffc107"/>
+    <rect x="246" y="155" width="146" height="12" rx="6" fill="#fff"/>
+    <rect x="246" y="177" width="125" height="8" rx="4" fill="#e1d8f6"/>
+    <rect x="246" y="193" width="92" height="8" rx="4" fill="#e1d8f6"/>
+    <path d="M56 272h408l-34 40H91z" fill="#e3e1eb"/>
+    <path d="M78 276h365l-22 25H100z" fill="#fff"/>
+    <rect x="235" y="277" width="52" height="7" rx="3.5" fill="#b5b1c2"/>
+  </g>
+  <g transform="translate(502 210)">
+    <path d="M18 45a64 64 0 0 1 128 0" fill="none" stroke="#ffc107" stroke-width="19" stroke-linecap="round"/>
+    <rect x="9" y="39" width="29" height="65" rx="14" fill="#ffc107"/>
+    <rect x="126" y="39" width="29" height="65" rx="14" fill="#ffc107"/>
+  </g>
+  <g transform="translate(520 317) rotate(10)">
+    <rect width="72" height="118" rx="14" fill="#7026dd"/>
+    <rect x="6" y="10" width="60" height="96" rx="9" fill="#f7f5ff"/>
+    <circle cx="36" cy="91" r="15" fill="#ffc107"/>
+    <rect x="17" y="23" width="38" height="5" rx="2.5" fill="#d4cce7"/>
+    <rect x="17" y="35" width="29" height="5" rx="2.5" fill="#d4cce7"/>
+  </g>
+</svg>

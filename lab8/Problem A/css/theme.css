@@ -1,0 +1,208 @@
+:root {
+    --brand: #0e7490;
+    --brand-dark: #0b3c49;
+    --brand-sand: #fdf6e7;
+    --brand-accent: #f2b544;
+    --bs-primary: var(--brand);
+    --bs-primary-rgb: 14, 116, 144;
+    --bs-body-color: #22333b;
+    --bs-body-bg: var(--brand-sand);
+    --bs-body-font-family: "DM Sans", sans-serif;
+    --bs-link-color: var(--brand);
+    --bs-link-hover-color: var(--brand-dark);
+    --brand-heading-font: "Playfair Display", Georgia, serif;
+}
+
+body {
+    background-color: var(--brand-sand);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--brand-heading-font);
+}
+
+.navbar {
+    --bs-navbar-color: rgba(255, 255, 255, 0.8);
+    --bs-navbar-hover-color: #fff;
+    --bs-navbar-active-color: #fff;
+    --bs-navbar-brand-color: #fff;
+    --bs-navbar-brand-hover-color: #fff;
+    color: #fff;
+    background-color: var(--brand);
+}
+
+.navbar-brand {
+    font-family: var(--brand-heading-font);
+    font-weight: 700;
+}
+
+.navbar-brand svg {
+    color: var(--brand-accent);
+}
+
+.navbar .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.navbar .navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+.navbar .nav-link.active {
+    text-decoration: underline;
+    text-decoration-color: var(--brand-accent);
+    text-decoration-thickness: 0.18rem;
+    text-underline-offset: 0.4rem;
+}
+
+.btn-brand,
+.btn-offer {
+    color: var(--brand-dark);
+    background-color: var(--brand-accent);
+    border-color: var(--brand-accent);
+    font-weight: 600;
+}
+
+.btn-brand:hover,
+.btn-brand:focus-visible,
+.btn-offer:hover,
+.btn-offer:focus-visible {
+    color: var(--brand-dark);
+    background-color: #f6c76b;
+    border-color: #f6c76b;
+}
+
+.hero-slide {
+    display: flex;
+    min-height: 86vh;
+    align-items: center;
+    padding: 5rem 0;
+    color: #fff;
+    text-shadow: 0 2px 6px rgba(11, 60, 73, 0.8);
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-slide .btn-primary {
+    --bs-btn-color: var(--brand-dark);
+    --bs-btn-bg: var(--brand-accent);
+    --bs-btn-border-color: var(--brand-accent);
+    --bs-btn-hover-color: var(--brand-dark);
+    --bs-btn-hover-bg: #f6c76b;
+    --bs-btn-hover-border-color: #f6c76b;
+    --bs-btn-active-color: var(--brand-dark);
+    --bs-btn-active-bg: #e6a62d;
+    --bs-btn-active-border-color: #e6a62d;
+    text-shadow: none;
+}
+
+.hero-slide--welcome {
+    background-image:
+        linear-gradient(90deg, rgba(11, 60, 73, 0.9), rgba(11, 60, 73, 0.2)),
+        radial-gradient(ellipse at 75% 40%, #f2b544, #0e7490 60%, #0b3c49);
+}
+
+.hero-slide--relax {
+    background-image:
+        linear-gradient(90deg, rgba(11, 60, 73, 0.9), rgba(11, 60, 73, 0.2)),
+        radial-gradient(ellipse at 75% 40%, #fdf6e7, #0e7490 60%, #0b3c49);
+}
+
+.hero-slide--discover {
+    background-image:
+        linear-gradient(90deg, rgba(11, 60, 73, 0.9), rgba(11, 60, 73, 0.2)),
+        radial-gradient(ellipse at 75% 40%, #f2b544, #0e7490 60%, #0b3c49);
+}
+
+#about {
+    background-color: #fff;
+}
+
+.section-title {
+    color: var(--brand-dark);
+}
+
+.section-title::after {
+    display: block;
+    width: 3.75rem;
+    height: 0.25rem;
+    margin-top: 0.6rem;
+    background-color: var(--brand-accent);
+    content: "";
+}
+
+.section-title.text-center::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.room-card-img {
+    aspect-ratio: 2 / 1;
+    background-position: center;
+    background-size: cover;
+}
+
+.room-card-img--garden {
+    background-image: linear-gradient(135deg, #85ccd2, #0e7490);
+}
+
+.room-card-img--sea {
+    background-image: linear-gradient(135deg, #f2b544, #0e7490 65%, #0b3c49);
+}
+
+.room-card-img--family {
+    background-image: linear-gradient(135deg, #c2e3e5, #0b3c49);
+}
+
+.room-card--featured {
+    border-color: var(--brand);
+}
+
+#contact {
+    background-color: #fff;
+}
+
+.booking-container {
+    max-width: 760px;
+}
+
+.site-footer {
+    color: #fff;
+    background-color: var(--brand-dark);
+}
+
+.footer-brand,
+.site-footer a {
+    color: #fff;
+}
+
+.footer-brand {
+    font-family: var(--brand-heading-font);
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.footer-brand svg {
+    color: var(--brand-accent);
+}
+
+.site-footer a:hover,
+.site-footer a:focus-visible {
+    color: var(--brand-accent);
+}
+
+.footer-heading {
+    color: var(--brand-accent);
+    font-family: var(--bs-body-font-family);
+    font-size: 0.875rem;
+    text-transform: uppercase;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.3);
+}
